@@ -17,6 +17,9 @@ checkpoints/
 data/
 wandb/
 
+# Claude Code local settings
+.claude/
+
 # IDE directories
 .idea/
 # .vscode/
